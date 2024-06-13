@@ -1,5 +1,7 @@
 from profanity_check import predict, predict_prob
 
+import utils.transport
+import utils.session
 print(predict([
   'predict() takes an array and returns a 1 for each string if it is offensive, else 0.',
   'fuck you',
